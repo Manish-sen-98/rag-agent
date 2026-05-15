@@ -1,5 +1,12 @@
-from langchain_huggingface import HuggingFaceEmbeddings
+from langchain_community.embeddings import JinaEmbeddings
+import os
+from dotenv import load_dotenv
 
-embedding_model = HuggingFaceEmbeddings(
-    model_name="sentence-transformers/all-MiniLM-L6-v2"
+load_dotenv()
+
+JINA_API_KEY = os.getenv("JINA_API_KEY")
+
+embedding_model = JinaEmbeddings(
+    jina_api_key=JINA_API_KEY,
+    model_name="jina-embeddings-v2-base-en"
 )

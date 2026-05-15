@@ -8,10 +8,8 @@ langchain-groq
 langchain-qdrant
 qdrant-client
 
-# Embeddings & Transformers
-sentence-transformers
-transformers
-torch
+# Embeddings & Transformers (API Based)
+# No local torch/transformers to save memory
 
 # Document Loaders
 pypdf
