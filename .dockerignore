@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.git/
+.gitignore
+.qodo/
+scratch/
+vectorstore/faiss_index/
+data/
+# Exclude data and vectorstore if you want to ingest them inside the container 
+# or mount them as volumes. Usually, you want to mount the vectorstore.

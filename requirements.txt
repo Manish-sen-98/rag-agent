@@ -1,0 +1,39 @@
+# Core LangChain
+langchain
+langchain-core
+langchain-community
+langchain-groq
+
+# Vector Database
+langchain-qdrant
+qdrant-client
+
+# Embeddings & Transformers
+sentence-transformers
+transformers
+torch
+
+# Document Loaders
+pypdf
+python-docx
+unstructured
+
+# Environment Variables
+python-dotenv
+
+# API Framework (if using backend)
+fastapi
+uvicorn
+
+# Utilities
+tiktoken
+numpy
+pandas
+
+# Optional - Better text splitting & parsing
+beautifulsoup4
+lxml
+
+# Optional - HTTP requests
+requests
+httpx

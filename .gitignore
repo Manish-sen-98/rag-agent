@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Environment variables
+.env
+
+# Vector Store (Local FAISS or Cache)
+vectorstore/
+*.faiss
+*.pkl
+
+# IDEs
+.vscode/
+.idea/
+.qodo/
+.ruff_cache/
+
+# Data and Logs
+data/raw/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
